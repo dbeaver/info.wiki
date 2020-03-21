@@ -10,3 +10,11 @@
 #### Contacts
 - support@dbeaver.com - Primary commercial support email
 - dbeaver@jkiss.org - Primary community edition support email
+
+#### DBeaver Corporation headquarters
+
+Address:
+77 Water street, 8th floor, New York, NY 10005, United States
+
+Phone: 
++1 347 809 3202
