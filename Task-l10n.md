@@ -15,6 +15,7 @@ This task is about localization (l10n) and internationalization (i18n) of such h
    - "Save task"
    - "Open Tasks view"
    - "Show view"
+   As a result you have to have new Java constants in `TaskUIMessages` class and new strings in appropriate i18n property files.
 1. Translate this strings on to at least one language (e.g. Chinese or Russian)
 1. You can check results on the last page Data Transfer wizard (https://github.com/dbeaver/dbeaver/wiki/Data-transfer). You can use sample database which is included in DBeaver CE (SQLite) to test your changes.
 1. Make pull request with your changes (in your personal GitHub repository)
