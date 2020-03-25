@@ -22,4 +22,5 @@ Follow our standard naming convention for resource localization (you can find bi
  After translation you have to see translated labels instead of English ones (by default DBeaver starts in your local OS language).   
 You can use sample database which is included in DBeaver CE (SQLite) to test your changes.
 1. Make pull request with your changes (in your personal GitHub repository, not in dbeaver/dbeaver)
+1. Add a screenshot of localized wizard page in PR comment
 1. Send link to your PR to us
