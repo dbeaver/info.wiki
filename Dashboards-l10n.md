@@ -3,7 +3,8 @@
 DBeaver is multi-language application. We have translations for big number of UI messages/labels for many languages (including German, French, Chinese, Russian and others).
 But some UI labels are still hardcoded in Java sources.
 
-This task is about localization (l10n) and internationalization (i18n) of such hardcoded strings.
+This task is about localization (l10n) and internationalization (i18n) of such hardcoded strings.  
+It is also a practical task for Eclipse RCP development environment configuration and Database connection configuration.  
 
 ### l10n instructions
 
