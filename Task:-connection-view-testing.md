@@ -17,4 +17,4 @@ You will test one of the many DBeaver features. This instruction helps to find t
 The Connection view item has a sub-menu. You need to test two top sub-menu items: Simple and Advanced.
 
 ### Additional documentation
-You can find more information about the product on GitHub: https://github.com/dbeaver/dbeaver/wiki.
+You can find more information about the product on [GitHub](https://github.com/dbeaver/dbeaver/wiki).
