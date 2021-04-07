@@ -1,1 +1,1 @@
-&copy; 2020 DBeaver Corporation
+&copy; 2021 DBeaver Corporation
