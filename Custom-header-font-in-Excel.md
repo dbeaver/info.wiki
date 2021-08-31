@@ -1,1 +1,0 @@
-This task must solve (at least partially) ticket https://github.com/dbeaver/dbeaver/issues/8119
