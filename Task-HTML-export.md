@@ -6,7 +6,7 @@ It is used by millions people globally.
 
 ## Configure background color in HTML export format
 
-There is a data export tool in DBeaver (https://github.com/dbeaver/dbeaver/wiki/Data-transfer). You can export table data in different formats. One of the supported formats is Excel spreadsheet (XLSX).  
+There is a data export tool in DBeaver (https://github.com/dbeaver/dbeaver/wiki/Data-transfer). You can export table data in different formats. One of the supported formats is HTML document.  
 
 You need to add a new configuration parameter for the HTML format "Background color".  
 The HTML exporter (Java class) must use this parameter to specify background color for the HTML document. Currently it uses hardcoded color `D0E3FA`.  
