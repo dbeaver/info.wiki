@@ -23,8 +23,8 @@ Use Eclipse to write code and run/debug application.  All changes has to be done
 
 ## Test results
 
-- Make a pull request with your changes. 
+- Make a pull request with your changes in your personal forked GitHub repository.
 - Add a screenshot of the HTML format export configuration page.
 - Send us a link to your PR.
 
-**Important**: Make PR in your personal forked GitHub repository, not in dbeaver/dbeaver.
+**Important**: Do NOT make PR in repository dbeaver/dbeaver.
