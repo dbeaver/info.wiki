@@ -13,3 +13,7 @@ In the end, it must return the temperature value back to the user.
 Table **weather_history** has two columns:
 * weather_date DATE
 * weather_value VARCHAR
+
+### Test results
+* Create a project on GitHub for your task.
+* Send us a link to your project.
